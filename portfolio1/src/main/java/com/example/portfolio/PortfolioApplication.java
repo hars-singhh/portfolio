@@ -14,7 +14,7 @@ public class PortfolioApplication {
         SpringApplication.run(PortfolioApplication.class, args);
         System.out.println("🚀 Portfolio Application Started Successfully!");
           BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();
-        String hash = encoder.encode("Hars2005");
+        String hash = encoder.encode("admin123");
         System.out.println(hash);
     }
 
