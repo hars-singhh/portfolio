@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy | Hars Singh</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body{
+      padding:0;
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      background: black;
+      color: var(--text-main);
+    }
+
+    nav.navbar{
+      position: fixed;
+      top:0;
+      width:100%;
+      z-index:1000;
+    }
+
+    .nav-container{
+      max-width:1200px;
+      margin:0 auto;
+      padding:0 1.8rem;
+    }
+
+    .spacer-for-navbar{
+      height:72px;
+    }
+
+    .legal-container{
+      padding:48px 28px;
+      max-width:900px;
+      margin:56px auto;
+    }
+
+    #legal-content{
+      padding:40px;
+      border-radius:14px;
+      line-height:1.65;
+      background: linear-gradient(
+        180deg,
+        rgba(255,255,255,0.05),
+        rgba(255,255,255,0.015)
+      );
+      border:1px solid rgba(0,245,255,0.25);
+      box-shadow:
+        0 0 20px rgba(0,245,255,0.18),
+        inset 0 0 24px rgba(0,245,255,0.06);
+    }
+
+    #legal-content h1,
+    #legal-content h2{
+      color: var(--text-main);
+      text-shadow:
+        0 0 6px rgba(0,245,255,0.6),
+        0 0 14px rgba(0,245,255,0.35);
+    }
+
+    #legal-content h2{
+      margin-top:32px;
+    }
+
+    #legal-content p,
+    #legal-content li{
+      color: var(--text-main);
+      font-size:16px;
+    }
+
+    #legal-content a{
+      color: var(--neon-blue);
+      text-decoration:none;
+    }
+
+    #legal-content a:hover{
+      text-shadow:0 0 8px var(--neon-blue);
+    }
+
+    /* Footer */
+    .site-footer{
+      margin-top:40px;
+      color:var(--text-main);
+      border-top:1px solid rgba(0,245,255,0.2);
+      box-shadow:0 -6px 20px rgba(0,245,255,0.08);
+    }
+
+    .footer-about p,
+    .footer-links a{
+      color:var(--text-muted);
+      opacity:0.95;
+    }
+
+    .footer-social-links a{
+      color:var(--text-main);
+      font-size:18px;
+      margin-right:10px;
+      padding:8px;
+      border-radius:8px;
+      transition:transform .18s,color .18s;
+      display:inline-flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .footer-social-links a:hover{
+      color:var(--neon-blue);
+      transform:translateY(-3px);
+    }
+
+    .social-emoji{
+      font-size:13px;
+      line-height:1;
+      margin-bottom:2px;
+      opacity:0.85;
+    }
+
+    @media (max-width:768px){
+      .legal-container{
+        padding:28px 18px;
+        margin-top:86px;
+      }
+      .spacer-for-navbar{
+        height:88px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar neon-glow">
+  <div class="nav-container">
+    <div class="logo neon-text">
+      <i class="fas fa-code glitch" data-text="HS"></i>
+      Hars Singh
+    </div>
+
+    <ul class="nav-menu">
+      <li><a href="index.html#home" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="index.html#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+      <li><a href="index.html#projects" class="nav-link"><i class="fas fa-diagram-project"></i> Projects</a></li>
+      <li><a href="index.html#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="admin.html" class="admin-btn premium-btn">
+        <i class="fas fa-crown"></i> Admin
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="spacer-for-navbar"></div>
+
+<!-- LEGAL CONTENT -->
+<div class="legal-container">
+  <main id="legal-content">
+    Loading...
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <h3>About</h3>
+      <p id="footer-about-text">Loading...</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Links</h3>
+      <ul>
+        <li><a href="index.html#about">About us</a></li>
+        <li><a href="index.html#contact">Contact us</a></li>
+        <li><a href="terms.html" target="_blank">Terms & Conditions</a></li>
+        <li><a href="privacy.html" target="_blank">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h3>Follow</h3>
+      <div class="footer-social-links" id="footer-social-links"></div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span id="footer-copy">© Hars Singh. All rights reserved.</span>
+  </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="script.js"></script>
+
+<script>
+  function getConfig(){
+    try{
+      const r = localStorage.getItem('portfolioConfig');
+      return r ? JSON.parse(r) : null;
+    }catch(e){
+      console.error(e);
+      return null;
+    }
+  }
+
+  const cfg = getConfig();
+  const el = document.getElementById('legal-content');
+
+  if(cfg && cfg.privacyHTML){
+    el.innerHTML = cfg.privacyHTML;
+  }else{
+    el.innerHTML = `
+      <h1>Privacy Policy</h1>
+      <p>No privacy policy set. Please add it from the admin panel.</p>
+    `;
+  }
+
+  // Footer content
+  document.getElementById('footer-about-text').textContent =
+    cfg?.footerAbout || cfg?.aboutText || 'Passionate backend developer building scalable systems and APIs.';
+
+  document.getElementById('footer-copy').textContent =
+    `© ${new Date().getFullYear()} ${cfg?.name || 'Hars Singh'}. All rights reserved.`;
+
+  // Social icons with emojis
+  const footerSocialEl = document.getElementById('footer-social-links');
+  const socials = cfg?.socials || {};
+
+  const emojiMap = {
+    instagram: '📸',
+    facebook: '📘',
+    twitter: '🐦',
+    linkedin: '💼'
+  };
+
+  const iconMap = {
+    instagram: 'fab fa-instagram',
+    facebook: 'fab fa-facebook-f',
+    twitter: 'fab fa-x-twitter',
+    linkedin: 'fab fa-linkedin-in'
+  };
+
+  footerSocialEl.innerHTML = Object.keys(emojiMap)
+    .filter(k => socials[k])
+    .map(k => `
+      <a href="${socials[k]}" target="_blank" title="${emojiMap[k]} ${k}">
+        <span class="social-emoji">${emojiMap[k]}</span>
+        <i class="${iconMap[k]}"></i>
+      </a>
+    `).join('');
+</script>
+
+</body>
+</html>
