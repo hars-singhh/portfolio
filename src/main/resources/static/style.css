@@ -1161,6 +1161,30 @@ html {
   padding-top: 0.9rem;
 }
 
+/* ========== MOBILE IMAGE FIX ========== */
+@media (max-width: 768px) {
+  .profile-avatar.morphing {
+    overflow: visible !important;
+    transform: none !important;
+    animation: none !important;
+  }
+  
+  .profile-photo#hero-image {
+    width: 160px !important;
+    height: 160px !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+    display: block !important;
+    visibility: visible !important;
+    position: relative !important;
+    z-index: 10 !important;
+  }
+  
+  .profile-card {
+    animation: none !important;
+    transform: none !important;
+  }
+
 @media (max-width: 768px) {
   .footer-inner {
     grid-template-columns: 1fr;

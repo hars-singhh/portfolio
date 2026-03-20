@@ -4,3 +4,4 @@ application-prod.properties
 application.properties
 *.log
 node_modules/
+

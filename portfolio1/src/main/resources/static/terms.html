@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Terms & Conditions</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Page layout overrides so header/footer stay full-width and content is centered */
+    body{
+      padding:0;
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      background: inherit;
+      color: var(--text-main);
+    }
+
+    .legal-container{
+      padding: 48px 28px;
+      max-width: 900px;
+      margin: 56px auto;
+    }
+
+    .legal-meta{ color: #9ca3af; font-size:13px; margin-bottom:12px; }
+
+    #legal-content{ padding:40px; background: rgba(255,255,255,0.02); border-radius:12px; color: var(--text-main); line-height:1.65; }
+    #legal-content h1, #legal-content h2, #legal-content h3 { color: var(--text-main); }
+    #legal-content p, #legal-content li { color: var(--text-main); font-size:16px; }
+
+    /* Make footer text and social icons more visible */
+    .site-footer { margin-top: 40px; color: var(--text-main); }
+    .footer-about p, .footer-links a { color: var(--text-muted); opacity:0.95; }
+    .footer-social-links a { color: var(--text-main); font-size:18px; margin-right:8px; padding:6px; border-radius:6px; transition: transform .18s, color .18s; }
+    .footer-social-links a:hover { color: var(--neon-blue); transform: translateY(-2px); }
+
+    /* Respect fixed navbar so content isn't hidden under it */
+    nav.navbar { position: fixed; top:0; width:100%; z-index:1000; }
+    .nav-container{ max-width:1200px; margin:0 auto; padding:0 1.8rem; }
+    .spacer-for-navbar { height: 72px; }
+/* Page layout overrides so header/footer stay full-width and content is centered */
+body{
+  padding:0;
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: black;
+  color: var(--text-main);
+}
+
+/* Container */
+.legal-container{
+  padding:48px 28px;
+  max-width:900px;
+  margin:56px auto;
+}
+
+/* Meta text */
+.legal-meta{
+  color:#9ca3af;
+  font-size:13px;
+  margin-bottom:12px;
+}
+
+/* ===== Neon Glass Content Box ===== */
+#legal-content{
+  padding:40px;
+  border-radius:14px;
+  line-height:1.65;
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.05),
+    rgba(255,255,255,0.015)
+  );
+  border:1px solid rgba(0,245,255,0.25);
+  box-shadow:
+    0 0 18px rgba(0,245,255,0.16),
+    inset 0 0 22px rgba(0,245,255,0.06);
+}
+
+/* Headings glow */
+#legal-content h1,
+#legal-content h2,
+#legal-content h3{
+  color: var(--text-main);
+  text-shadow:
+    0 0 6px rgba(0,245,255,0.6),
+    0 0 14px rgba(0,245,255,0.35);
+}
+
+#legal-content h2{
+  margin-top:32px;
+}
+
+/* Text */
+#legal-content p,
+#legal-content li{
+  color: var(--text-main);
+  font-size:16px;
+}
+
+/* Links */
+#legal-content a{
+  color: var(--neon-blue);
+  text-decoration:none;
+}
+#legal-content a:hover{
+  text-shadow:0 0 8px var(--neon-blue);
+}
+
+/* ===== Footer visibility & glow ===== */
+.site-footer{
+  margin-top:40px;
+  color:var(--text-main);
+  border-top:1px solid rgba(0,245,255,0.2);
+  box-shadow:0 -6px 20px rgba(0,245,255,0.08);
+}
+
+.footer-about p,
+.footer-links a{
+  color:var(--text-muted);
+  opacity:0.95;
+}
+
+/* Social icons */
+.footer-social-links a{
+  color:var(--text-main);
+  font-size:18px;
+  margin-right:10px;
+  padding:8px;
+  border-radius:8px;
+  transition:transform .18s,color .18s;
+}
+
+.footer-social-links a:hover{
+  color:var(--neon-blue);
+  transform:translateY(-3px);
+}
+
+/* Respect fixed navbar */
+nav.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:1000;
+}
+
+.nav-container{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 1.8rem;
+}
+
+.spacer-for-navbar{
+  height:72px;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .legal-container{
+    padding:28px 18px;
+    margin-top:86px;
+  }
+  .spacer-for-navbar{
+    height:88px;
+  }
+}
+
+    @media (max-width:768px){ .legal-container{ padding:28px 18px; margin-top:86px; } .spacer-for-navbar{ height: 88px; } }
+  </style>
+</head>
+<body>
+  <!-- Header (shared with site) -->
+  <nav class="navbar neon-glow">
+    <div class="nav-container">
+      <div class="logo neon-text">
+        <i class="fas fa-code glitch" data-text="HS"></i>
+        Hars Singh
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html#home" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="index.html#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+        <li><a href="index.html#projects" class="nav-link"><i class="fas fa-diagram-project"></i> Projects</a></li>
+        <li><a href="index.html#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="admin.html" class="admin-btn premium-btn"><i class="fas fa-crown"></i> Admin</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="spacer-for-navbar"></div>
+  <div class="legal-container">
+    <main id="legal-content">
+      Loading...
+    </main>
+  </div>
+
+  <!-- Footer (copied from site) -->
+  <footer class="site-footer" style="margin-top: 40px;">
+    <div class="footer-inner">
+      <div class="footer-about">
+        <h3>About</h3>
+        <p id="footer-about-text">Loading...</p>
+      </div>
+      <div class="footer-links">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="index.html#about">About us</a></li>
+          <li><a href="index.html#contact">Contact us</a></li>
+          <li><a href="terms.html" target="_blank" rel="noreferrer">Terms & Conditions</a></li>
+          <li><a href="privacy.html" target="_blank" rel="noreferrer">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h3>Follow</h3>
+        <div class="footer-social-links" id="footer-social-links"></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span id="footer-copy">© Hars Singh. All rights reserved.</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function getConfig(){try{const r=localStorage.getItem('portfolioConfig');return r?JSON.parse(r):null}catch(e){console.error(e);return null}}
+    const cfg = getConfig();
+    const el = document.getElementById('legal-content');
+    if (cfg && cfg.termsHTML) {
+      el.innerHTML = cfg.termsHTML;
+    } else {
+      el.innerHTML = '<h1>Terms & Conditions</h1><p>No terms set. Edit them in the admin panel.</p>';
+    }
+
+    // populate footer
+    const footerAboutEl = document.getElementById('footer-about-text');
+    const footerCopyEl = document.getElementById('footer-copy');
+    const footerSocialEl = document.getElementById('footer-social-links');
+    if (footerAboutEl) footerAboutEl.textContent = cfg?.footerAbout || cfg?.aboutText || 'Passionate backend developer building scalable systems and APIs.';
+    if (footerCopyEl) footerCopyEl.textContent = `© ${new Date().getFullYear()} ${cfg?.name || 'Hars Singh'}. All rights reserved.`;
+    if (footerSocialEl) {
+      const socials = cfg?.socials || {};
+      const links = [
+        { key: 'instagram', icon: 'fab fa-instagram' },
+        { key: 'facebook', icon: 'fab fa-facebook-f' },
+        { key: 'twitter', icon: 'fab fa-x-twitter' },
+        { key: 'linkedin', icon: 'fab fa-linkedin-in' },
+      ].filter(s => socials[s.key]);
+      footerSocialEl.innerHTML = links.map(s => {
+        const title = s.key[0].toUpperCase() + s.key.slice(1);
+        return `<a href="${socials[s.key]}" target="_blank" rel="noreferrer" title="${title}" aria-label="${title}"><i class="${s.icon}"></i></a>`;
+      }).join('');
+    }
+
+    // init lenis if available
+    if (window.initLenis) {
+      try { initLenis(); } catch(e) { console.warn('Lenis init failed', e); }
+    }
+  </script>
+</body>
+</html>

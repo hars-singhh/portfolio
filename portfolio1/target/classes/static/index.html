@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hars Singh - Backend Developer | Kolkata</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+</head>
+<body data-theme="light">
+    <!-- ✅ Scroll progress bar -->
+    <div id="scroll-progress"></div>
+    
+    <!-- Premium Multi-Layer Particle System -->
+    <canvas id="bg-particles"></canvas>
+    <canvas id="fg-particles"></canvas>
+
+    <!-- Neon Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <!-- Navigation with Morphing -->
+    <nav class="navbar neon-glow">
+        <div class="nav-container">
+            <div class="logo neon-text">
+                <i class="fas fa-code glitch" data-text="HS"></i>
+                Hars Singh
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#skills" class="nav-link"><i class="fas fa-graduation-cap"></i> Skills</a></li>
+                <!-- ✅ UNCOMMENTED Education & Languages -->
+                <li><a href="#education" class="nav-link"><i class="fas fa-school"></i> Education</a></li>
+                <li><a href="#languages" class="nav-link"><i class="fas fa-globe"></i> Languages</a></li>
+                <li><a href="#experience" class="nav-link"><i class="fas fa-briefcase"></i> Experience</a></li>
+                <li><a href="#projects" class="nav-link"><i class="fas fa-diagram-project"></i> Projects</a></li>
+                <li><a href="#certificates" class="nav-link"><i class="fas fa-award"></i> Certificates</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="login.html" class="admin-btn premium-btn">
+                    <i class="fas fa-crown"></i> Admin
+                </a>
+               
+            </div>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO - Matrix Rain + 3D Morphing -->
+ <section id="home" class="hero section">
+  <canvas class="matrix-rain"></canvas>
+
+  <div class="hero-content">
+    <div class="hero-badge premium-badge">
+      <span id="hero-role">Backend Developer</span>
+    </div>
+
+    <h1 class="hero-title glitch-text" id="hero-name" data-text="Hars Singh">
+      <!-- JS will rebuild these spans; this is only fallback -->
+      <span class="char" data-char="H">H</span>
+      <span class="char" data-char="a">a</span>
+      <span class="char" data-char="r">r</span>
+      <span class="char" data-char="s">s</span><br>
+      <span class="char" data-char="S">S</span>
+      <span class="char" data-char="i">i</span>
+      <span class="char" data-char="n">n</span>
+      <span class="char" data-char="g">g</span>
+      <span class="char" data-char="h">h</span>
+    </h1>
+
+    <p class="hero-subtitle neon-glow">
+      Crafting Scalable Solutions from
+      <span class="location-highlight glitch" id="hero-location">
+        Kolkata, West Bengal
+      </span>
+    </p>
+
+            <!-- Animated Stats with Neon Counters -->
+            <div class="hero-stats">
+                <div class="stat-item neon-box">
+                    <div class="stat-number" id="years-stat" data-target="0">0</div>
+                    <div class="stat-label">Skills</div>
+                </div>
+                <div class="stat-item neon-box">
+                    <div class="stat-number" id="projects-stat" data-target="0">0</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+                <div class="stat-item neon-box">
+                    <div class="stat-number" id="clients-stat" data-target="0">0</div>
+                    <div class="stat-label">Clients</div>
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary premium-btn floating">
+                    <i class="fas fa-paper-plane"></i> Get In Touch
+                    <div class="btn-glow"></div>
+                </a>
+                <a href="#projects" class="btn-secondary premium-btn floating delay-1">
+                    <i class="fas fa-rocket"></i> View Projects
+                    <div class="btn-glow"></div>
+                </a>
+                <button id="download-cv" class="btn-secondary premium-btn floating delay-2">
+                    <i class="fas fa-file-arrow-down"></i> Download CV
+                    <div class="btn-glow"></div>
+                </button>
+            </div>
+        </div>
+
+         <!-- 3D Morphing Profile with Particles -->
+  <div class="hero-visual">
+    <div class="profile-orbit">
+      <div class="profile-card glassmorphism neon-glow">
+        <div class="profile-avatar morphing">
+          <img src="image/Portfolio_image.jpeg"
+               alt="Hars Singh"
+               class="profile-photo"
+               id="hero-image">
+          <div class="avatar-ring"></div>
+        </div>
+        <div class="profile-glow-ring"></div>
+        <div class="profile-particles"></div>
+      </div>
+    </div>
+  </div>
+</section>
+    <!-- About with Typing Animation -->
+    <section id="about" class="section">
+        <h2 class="section-title glitch-text">About Me</h2>
+        <div class="about-content typewriter">
+            <p id="about-text">Loading...</p>
+        </div>
+    </section>
+
+    <!-- Skills with Liquid Fill + Particle Burst -->
+    <section id="skills" class="section">
+        <h2 class="section-title glitch-text">Skills Mastery</h2>
+        <div class="skills-grid" id="skills-grid">Loading skills...</div>
+    </section>
+
+    <!-- ✅ Education Section - FIXED with placeholder -->
+    <section id="education" class="section">
+        <h2 class="section-title glitch-text">Education</h2>
+        <div class="timeline-3d" id="education-timeline">Loading education...</div>
+    </section>
+
+    <!-- ✅ Languages Section - FIXED with placeholder -->
+    <section id="languages" class="section">
+        <h2 class="section-title glitch-text">Languages</h2>
+        <div class="skills-grid" id="languages-grid">Loading languages...</div>
+    </section>
+
+    <!-- Experience with 3D Timeline -->
+    <section id="experience" class="section">
+        <h2 class="section-title glitch-text">
+            Experience
+            <span id="skills-count-badge" class="skills-count-badge"></span>
+        </h2>
+        <div class="timeline-3d" id="experience-timeline">Loading experience...</div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title glitch-text">Featured Projects</h2>
+        <div class="timeline-3d" id="projects-timeline">Loading projects...</div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section">
+        <h2 class="section-title glitch-text">Certifications</h2>
+        <div class="certificates-grid" id="certificates-grid">Loading certificates...</div>
+    </section>
+
+    <!-- Contact with Floating Elements -->
+    <section id="contact" class="section">
+        <h2 class="section-title glitch-text">Let's Connect</h2>
+        <div class="contact-content">Loading contact...</div>
+    </section>
+
+    <!-- ✅ FULL CV Template (hidden, print only) -->
+    <div id="cv-container" style="position: fixed; inset: 0; background: #ffffff; color: #111111; font-family: 'Inter', system-ui, sans-serif; padding: 32px 40px; display: none; overflow-y: auto; z-index: 9999;">
+        <div class="cv-wrapper">
+            <div class="cv-header">
+                <h1 class="cv-name">HARS SINGH</h1>
+                <p class="cv-title">BACKEND DEVELOPER</p>
+                <p class="cv-meta" id="cv-meta"></p>
+            </div>
+
+            <div style="display: flex; gap: 40px;">
+                <!-- Left column -->
+                <div style="flex: 1;">
+                    <div class="cv-section">
+                        <h2>CONTACT</h2>
+                        <p id="cv-phone-line"></p>
+                        <p id="cv-email-line"></p>
+                        <p id="cv-address-line"></p>
+                        <p id="cv-portfolio-line"></p>
+                    </div>
+
+                    <div class="cv-section">
+                        <h2>SKILLS</h2>
+                        <ul id="cv-skills-list"></ul>
+                    </div>
+
+                    <div class="cv-section">
+                        <h2>LANGUAGES</h2>
+                        <ul id="cv-languages-list"></ul>
+                    </div>
+
+                    <div class="cv-section">
+                        <h2>REFERENCES</h2>
+                        <p>Available on request</p>
+                    </div>
+                </div>
+
+                <!-- Right column -->
+                <div style="flex: 2;">
+                    <div class="cv-section">
+                        <h2>PROFILE</h2>
+                        <p id="cv-profile"></p>
+                    </div>
+
+                    <div class="cv-section">
+                        <h2>WORK EXPERIENCE & PROJECTS</h2>
+                        <div id="cv-experience-list"></div>
+                    </div>
+
+                    <div class="cv-section">
+                        <h2>EDUCATION</h2>
+                        <div id="cv-education-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <h3>About</h3>
+      <p id="footer-about-text">
+        Passionate backend developer building scalable systems and APIs.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Links</h3>
+      <ul>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#contact">Contact us</a></li>
+        <li><a href="terms.html"  rel="noreferrer">Terms & Conditions</a></li>
+        <li><a href="privacy.html"  rel="noreferrer">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="footer-social-links" id="footer-social-links">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span id="footer-copy">
+      © ${new Date().getFullYear()} Hars Singh. All rights reserved.
+    </span>
+  </div>
+</footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
